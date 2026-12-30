@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Smart Salon 33</title>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@500;700&family=Jost:wght@300;400;500&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <canvas id="bg" aria-hidden="true"></canvas>
+  <nav><a href="#intro" class="logo" aria-label="Smart Salon 33 home"><svg viewBox="0 0 24 24" width="24" height="24"
+        fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+        <circle cx="6" cy="6" r="3" />
+        <circle cx="6" cy="18" r="3" />
+        <path d="M8.5 8 20 18M8.5 16 20 6" />
+      </svg>Smart Salon</a><button id="menu" aria-expanded="false">Menu</button>
+    <div><a href="#services">Services</a><a href="#gallery">Gallery</a><a href="#locations">Branches</a><a
+        href="#booking">Book</a></div>
+  </nav>
+  <main>
+    <section id="intro">
+      <div class="beam"></div>
+      <h1 class="brand" aria-label="Smart Salon 33">SMART SALON 33</h1>
+      <p class="hint">SCROLL TO EXPLORE</p>
+    </section>
+
+    <section id="hero">
+      <div class="hero-bg"></div>
+      <div class="hero-model photo"
+        style="--img:url('https://images.unsplash.com/photo-1580618672591-eb180b1a973f?auto=format&fit=crop&q=75&w=1000')"
+        role="img" aria-label="Salon model"></div>
+      <div class="hero-text">
+        <h2>SMART SALON 33</h2>
+        <p>Look Smart. Feel Amazing.</p>
+        <a class="btn" href="#services">Explore Services</a> <a class="btn ghost" href="#booking">Book Appointment</a>
+      </div>
+    </section>
+
+    <section id="services">
+      <div class="stage"></div>
+    </section>
+
+    <section id="gallery" class="pad">
+      <h2>The Gallery</h2>
+      <div class="grid"></div>
+    </section>
+    <dialog id="lightbox">
+      <div class="photo"></div>
+      <form method="dialog"><button class="btn">Close</button></form>
+    </dialog>
+
+    <section id="about" class="pad">
+      <div class="photo tall"
+        style="--img:url('https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&q=75&w=1000')">
+      </div>
+      <div>
+        <h2 class="reveal">Beauty is Confidence.</h2>
+        <p class="reveal">At Smart Salon 33, every visit is made around you: your features, your style and your moment.
+        </p>
+      </div>
+    </section>
+
+    <section id="locations" class="pad">
+      <h2>Our Branches</h2>
+      <div class="cards branches"></div>
+    </section>
+
+    <section id="booking" class="pad">
+      <h2>Book Your Appointment</h2>
+      <form id="form" novalidate>
+        <label>Full Name<input name="name" required minlength="3"></label>
+        <label>Phone Number<input name="phone" type="tel" required pattern="[0-9+\s\-]{10,16}"></label>
+        <label>Select Service<select name="service" required>
+            <option value="">Choose a service</option>
+          </select></label>
+        <label>Select Branch<select name="branch" required>
+            <option value="">Choose a branch</option>
+          </select></label>
+        <label>Appointment Date<input name="date" type="date" required></label>
+        <label>Appointment Time<input name="time" type="time" required></label>
+        <label class="wide">Additional Notes<textarea name="notes" rows="3"></textarea></label>
+        <button class="btn wide">Send Booking Request</button>
+        <p class="wide" id="msg" role="status"></p>
+      </form>
+    </section>
+
+    <section id="reviews" class="pad">
+      <h2>Client Words</h2>
+      <div class="cards reviews"></div>
+    </section>
+
+    <section id="final">
+      <h2>YOUR BEAUTY. YOUR STYLE. YOUR SMART SALON.</h2>
+      <p>SMART SALON 33</p><a class="btn" href="#booking">Book Your Appointment</a>
+    </section>
+  </main>
+  <a class="btn" id="float" href="#booking">Book Now</a>
+  <footer>
+    <p>SMART SALON 33</p><small>Designed &amp; Developed by MASAZ</small>
+  </footer>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>
